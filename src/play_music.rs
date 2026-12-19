@@ -18,7 +18,7 @@ use std::thread::sleep;
 use std::time::Duration;
 use unicode_width::UnicodeWidthStr;
 
-const TICK_INTERVAL_MS: u64 = 2000;
+const TICK_INTERVAL_MS: u64 = 100;
 const UPDATE_INTERVAL_SECS: u64 = 1; // 1秒ごとに更新
 
 pub async fn play_music<P: AsRef<Path>>(
